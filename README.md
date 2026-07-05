@@ -136,8 +136,3 @@ git push -u origin main
 npm test
 ```
 
-## Ajouter le mail demandé sur GitHub
-
-Dans le repo GitHub :
-
-**Settings → Collaborators → Add people → fbamba99@gmail.com**
